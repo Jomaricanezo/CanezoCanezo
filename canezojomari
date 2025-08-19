@@ -1,0 +1,195 @@
+import java.util.LinkedList;
+import java.util.Queue;
+import java.util.Scanner;
+
+public class CustomerQueue {
+    public static void main(String[] args) {
+        Queue<String> customerQueue = new LinkedList<>();
+        Scanner scanner = new Scanner(System.in);
+        int choice;
+
+        do {
+            // Display Menu
+            System.out.println("\n--- Customer Queue Menu ---");
+            System.out.println("1. Add customer to queue");
+            System.out.println("2. Serve next customer");
+            System.out.println("3. View queue");
+            System.out.println("4. Exit");
+            System.out.print("Enter your choice (1-4): ");
+
+            // Read user choice
+            choice = scanner.nextInt();
+            scanner.nextLine(); // Consume newline
+
+            switch (choice) {
+                case 1:
+                    System.out.print("Enter customer name: ");
+                    String name = scanner.nextLine();
+                    customerQueue.add(name);
+                    System.out.println(name + " added to the queue.");
+                    break;
+
+                case 2:
+                    if (customerQueue.isEmpty()) {
+                        System.out.println("The queue is empty. No customer to serve.");
+                    } else {
+                        String servedCustomer = customerQueue.poll();
+                        System.out.println("Serving customer: " + servedCustomer);
+                    }
+                    break;
+
+                case 3:
+                    if (customerQueue.isEmpty()) {
+                        System.out.println("The queue is empty.");
+                    } else {
+                        System.out.println("Current queue: " + customerQueue);
+                    }
+                    break;
+
+                case 4:
+                    System.out.println("Exiting program. Goodbye!");
+                    break;
+
+                default:
+                    System.out.println("Invalid choice. Please enter a number from 1 to 4.");
+            }
+        } while (choice != 4);
+
+        scanner.close();
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
